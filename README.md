@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hello, my name is ste
+- I like ruan mei
+- currently a beginner programmer
+- I try and program whatever funny thing I dream about
 
-<!--
-**omarealest/omarealest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Learning
+- I've learnt a bit of Java from classes and C++ from leisure time.
+- I'm currently trying to learn C, and Rust.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Fun facts
+- I usually don't publish code because I'm ashamed of my whack skills
+- my goal is to try and get a job at a videogame company or make my own.
+- i have bad financial decisions
